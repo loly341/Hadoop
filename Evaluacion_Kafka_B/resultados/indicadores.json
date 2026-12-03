@@ -1,1 +1,7 @@
-
+{
+  "fecha_calculo": "2026-12-03T19:07:02.701230Z",
+  "estaciones_sin_bicicletas": 61,
+  "porcentaje_estaciones_sin_bicicletas": 11.15,
+  "estaciones_con_bicicletas": 486,
+  "total_estaciones": 547
+}
